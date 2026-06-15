@@ -1,3 +1,3 @@
 # LEARNING SHITS
 
-shi gonna be lit
+shi gonna be lit!
